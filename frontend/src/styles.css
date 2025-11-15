@@ -1,0 +1,5 @@
+body{font-family: Arial, sans-serif;margin:20px}
+.container{max-width:900px;margin:0 auto}
+input{padding:6px;margin:6px}
+table{width:100%;border-collapse:collapse}
+th,td{border:1px solid #ddd;padding:8px;text-align:left}
